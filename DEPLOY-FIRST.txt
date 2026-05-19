@@ -1,0 +1,45 @@
+
+# AETHREON IQ — FINAL DEPLOY NOTES
+
+## BEFORE DEPLOYING
+1. Open `.env`
+2. Replace:
+   <EFOHbbmcEIiQLpI9>
+   with your REAL MongoDB password
+
+## DEPLOYMENT
+Recommended:
+- GitHub
+- Render Web Service
+
+Build Command:
+npm install
+
+Start Command:
+npm start
+
+## FEATURES INCLUDED
+- Wallet Intelligence
+- Reputation Engine
+- Compare Wallets
+- Saved Searches
+- Notifications
+- AI Guidance Terminal
+- Theme Persistence
+- Avatar Persistence
+- Export System
+- Responsive Sidebar
+- MongoDB Persistence
+- Zero Authority DAO API integration
+
+## IMPORTANT
+The project already includes:
+- EJS
+- Node.js
+- Express.js
+- MongoDB
+- Responsive UI
+- Branding system
+- Logo integration
+- Render deployment config
+
